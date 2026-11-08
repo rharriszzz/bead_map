@@ -15,7 +15,7 @@ as noted in `bracelet-pattern-extractor.py`.
 
 ## Regenerate the image
 
-From the repository root, with Python 3.10 or newer:
+From the repository root, use maintained Python 3.14 (or a newer compatible version):
 
 ```sh
 python3 -m pip install 'Pillow==12.1.1'
