@@ -15,10 +15,10 @@ as noted in `bracelet-pattern-extractor.py`.
 
 ## Regenerate the image
 
-From the repository root, with Python 3.10 or newer:
+From the repository root, with Python 3.11 or newer:
 
 ```sh
-python3 -m pip install 'Pillow==12.1.1'
+python3 -m pip install 'Pillow==13.0.0'
 python3 scripts/generate_bead_map_figures.py
 ```
 
